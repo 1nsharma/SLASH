@@ -1,10 +1,26 @@
 # SLASH — Unified Intelligence & Scrap-to-Business OS
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-15-black.svg)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6.svg)](https://www.typescriptlang.org/)
+[![CI](https://github.com/1nsharma/SLASH/actions/workflows/ci.yml/badge.svg)](https://github.com/1nsharma/SLASH/actions/workflows/ci.yml)
+[![Fund](https://img.shields.io/badge/Sponsor-Polar.sh-7C3AED.svg)](https://polar.sh/1nsharma-labs)
 
 **SLASH (Repo Unifier)** turns fragmented websites, unfinished AI prototypes, GitHub repositories, OpenAPI specs, database schemas, and documentation into one connected **4-Zone Business Architecture** and a run-ready application bundle.
 
 It unites two core intelligence engines—**URLMIND** (Web & URL Intelligence) and **Repo Intelligence** (Source Code & Manifest Analysis)—through a shared graph engine, Auto-Bridging Business OS grid, human-approved **SLASH AI Copilot**, and **4-Stage Launch Studio**.
+
+## 30-Second Quickstart
+
+```bash
+git clone https://github.com/1nsharma/SLASH.git
+cd SLASH
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000), paste any public URL or GitHub repo (`vercel/ai`), and inspect or compose your unified architecture graph.
 
 ---
 
@@ -191,6 +207,6 @@ MIT © 2026 [1nsharma](./LICENSE)
 Maintained by **Amit Sharma (@1nsharma)** from Kanpur, India.
 
 - **Founder Email:** [amitsharma99976@gmail.com](mailto:amitsharma99976@gmail.com)
-- **Direct UPI & Bank Transfer:** 393741171@upi\ • PhonePe / Google Pay / Paytm: 393741171- **GitHub Profile:** [github.com/1nsharma](https://github.com/1nsharma)
+- **GitHub Profile:** [github.com/1nsharma](https://github.com/1nsharma)
 - **Organization Hub:** [github.com/1nsharma-labs](https://github.com/1nsharma-labs)
 - **Support & Bounties:** [polar.sh/1nsharma-labs](https://polar.sh/1nsharma-labs) • [GitHub Sponsors](https://github.com/sponsors/1nsharma)
